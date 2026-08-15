@@ -1,0 +1,21 @@
+<div>
+    <h1>COORDENADAS X E Y</h1>
+
+    <label>
+        X:
+    </label>
+    <!-- [(ngModel)] fai two-way binding: le e escribe a propiedade 'x' do compoñente -->
+    <!-- (ngModelChange) chama a actualizarPosicion() cada vez que o valor cambia -->
+    <!-- min/max limitan a entrada ao intervalo [-200, 200] -->
+    <input type="number" [(ngModel)]="x" min="-200" max="200" (ngModelChange)="actualizarPosicion()" />
+
+    <label>
+        Y:
+    </label>
+    <!-- Igual para o eixo Y -->
+    <input type="number" [(ngModel)]="y" min="-200" max="200" (ngModelChange)="actualizarPosicion()" />
+
+    <!-- #lenzo é a variable de template que @ViewChild('lenzo') captura en TS -->
+    <!-- width e height definen o tamaño real do canvas (non só CSS) -->
+    <canvas #lenzo width="400" height="400"></canvas>
+</div>

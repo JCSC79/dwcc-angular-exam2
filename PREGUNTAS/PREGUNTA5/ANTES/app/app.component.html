@@ -1,0 +1,46 @@
+<div>
+    <h1>COORDENADAS X E Y</h1>
+
+    <!-- [formGroup] asocia o FormGroup definido en TS con este formulario HTML -->
+    <form [formGroup]="formulario">
+        <label>X:</label>
+
+        <!-- formControlName="x" enlaza este input co FormControl 'x' do FormGroup -->
+        <!-- [class.valido] e [class.invalido] aplican clases CSS segundo o estado do control -->
+        <!-- .touched indica que o usuario xa interactuou co campo (tocouno e saiou) -->
+        <input type="number"
+               formControlName="x"
+               [class.valido]="formulario.get('x')!.valid && formulario.get('x')!.touched"
+               [class.invalido]="formulario.get('x')!.invalid && formulario.get('x')!.touched"
+               (input)="actualizarPosicion()" />
+
+        <!-- Mostramos a mensaxe de erro só se o campo foi tocado e ten erros -->
+        <!-- *ngIf non está dispoñible en reactive forms directamente, usamos @if de Angular 17+ -->
+        @if (formulario.get('x')!.invalid && formulario.get('x')!.touched) {
+          <span class="erro">
+            <!-- Comprobamos cal é o erro específico para mostrar a mensaxe correcta -->
+            @if (formulario.get('x')!.hasError('required')) { O valor é obrigatorio. }
+            @if (formulario.get('x')!.hasError('min')) { O valor mínimo é -200. }
+            @if (formulario.get('x')!.hasError('max')) { O valor máximo é 200. }
+          </span>
+        }
+
+        <label>Y:</label>
+
+        <input type="number"
+               formControlName="y"
+               [class.valido]="formulario.get('y')!.valid && formulario.get('y')!.touched"
+               [class.invalido]="formulario.get('y')!.invalid && formulario.get('y')!.touched"
+               (input)="actualizarPosicion()" />
+
+        @if (formulario.get('y')!.invalid && formulario.get('y')!.touched) {
+          <span class="erro">
+            @if (formulario.get('y')!.hasError('required')) { O valor é obrigatorio. }
+            @if (formulario.get('y')!.hasError('min')) { O valor mínimo é -200. }
+            @if (formulario.get('y')!.hasError('max')) { O valor máximo é 200. }
+          </span>
+        }
+    </form>
+
+    <canvas id="lenzo" width="400" height="400"></canvas>
+</div>

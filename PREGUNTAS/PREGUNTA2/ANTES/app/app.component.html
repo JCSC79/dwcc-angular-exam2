@@ -1,0 +1,12 @@
+<div>
+    <h1>COORDENADAS X E Y</h1>
+
+    <!-- (xChange) e (yChange) escoitan os eventos emitidos por @Output() en controis -->
+    <!-- Cando chega un evento, chamamos recibirX/recibirY para gardar o valor en app -->
+    <app-controis (xChange)="recibirX($event)" (yChange)="recibirY($event)"></app-controis>
+
+    <!-- [x] e [y] son property bindings que pasan os valores de app a grafica vía @Input() -->
+    <!-- Cada vez que x ou y cambian en app, Angular re-pasa os valores a grafica -->
+    <app-grafica [x]="x" [y]="y"></app-grafica>
+
+</div>

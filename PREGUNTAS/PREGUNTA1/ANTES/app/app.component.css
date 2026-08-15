@@ -1,0 +1,31 @@
+div {
+    margin: 100px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    width: 420px;
+    font-family: 'Trebuchet MS';
+}
+
+h1 {
+    grid-column: span 4;
+    text-align: center;
+}
+
+label {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+canvas {
+    border: 1px solid black;
+    grid-column: span 4;
+    width: 400px;
+    height: 400px;
+}
+
+input {
+    grid-column: 2 / span 3;
+    width: 280px;
+    text-align: right;
+}

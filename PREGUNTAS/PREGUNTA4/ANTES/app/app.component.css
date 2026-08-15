@@ -1,0 +1,13 @@
+div {
+    margin: 100px auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    width: 420px;
+    font-family: 'Trebuchet MS';
+}
+
+h1 {
+    text-align: center;
+}
+
