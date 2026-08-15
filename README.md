@@ -64,23 +64,21 @@ PATRÓN FORMS: PREGUNTA5 (FormGroup es estado, HTML es vista)
 ```
 dwcc-angular-exam2/
 ├── README.md (Este archivo)
-├── MATRIX.md (Matriz comparativa de conceptos)
+├── .gitignore
 │
-├── PREGUNTA1/
-│   ├── ENUNCIADO.md       ← Requisitos en gallego + castellano
-│   ├── SOLUCION.md        ← Explicación paso a paso (~400 líneas)
-│   ├── CONTEXTO.txt       ← Código fuente completo (portátil)
-│   ├── ANTES/             ← Código incompleto (para practicar)
-│   ├── DESPUÉS/           ← Código resuelto
-│   └── README.md          ← Descripción local
-│
-├── PREGUNTA2/ ... (misma estructura)
-├── PREGUNTA3/ ... (misma estructura)
-├── PREGUNTA4/ ... (misma estructura)
-├── PREGUNTA5/ ... (misma estructura)
-│
-└── .gitignore
-    └─ node_modules/, dist/, .angular/, etc.
+└── PREGUNTAS/
+    ├── PREGUNTA1/
+    │   ├── ENUNCIADO.md       ← Requisitos en gallego + castellano
+    │   ├── SOLUCION.md        ← Explicación paso a paso (~400 líneas)
+    │   ├── CONTEXTO.txt       ← Código fuente completo (portátil)
+    │   ├── ANTES/             ← Código incompleto (para practicar)
+    │   ├── DESPUÉS/           ← Código resuelto
+    │   └── src/, angular.json, etc.
+    │
+    ├── PREGUNTA2/ ... (misma estructura)
+    ├── PREGUNTA3/ ... (misma estructura)
+    ├── PREGUNTA4/ ... (misma estructura)
+    └── PREGUNTA5/ ... (misma estructura)
 ```
 
 ---
@@ -99,7 +97,7 @@ cd dwcc-angular-exam2
 ```bash
 git checkout sin-resolver
 
-cd PREGUNTA1
+cd PREGUNTAS/PREGUNTA1
 npm install
 ng serve --open
 # Verás código incompleto para que practiques
@@ -110,7 +108,7 @@ ng serve --open
 ```bash
 git checkout main
 
-cd PREGUNTA1
+cd PREGUNTAS/PREGUNTA1
 npm install
 ng serve --open
 # Verás código completo y funcionando
@@ -120,13 +118,13 @@ ng serve --open
 
 ```bash
 # Opción 1: En VS Code
-code PREGUNTA1/SOLUCION.md
+code PREGUNTAS/PREGUNTA1/SOLUCION.md
 
 # Opción 2: En terminal
-cat PREGUNTA1/SOLUCION.md | less
+cat PREGUNTAS/PREGUNTA1/SOLUCION.md | less
 
 # Opción 3: En GitHub
-# Abre https://github.com/JCSC79/dwcc-angular-exam2/blob/main/PREGUNTA1/SOLUCION.md
+# Abre https://github.com/JCSC79/dwcc-angular-exam2/blob/main/PREGUNTAS/PREGUNTA1/SOLUCION.md
 ```
 
 ---
@@ -174,11 +172,11 @@ Cada PREGUNTA incluye un **SOLUCION.md** extenso (~400-650 líneas) con:
 
 | Pregunta | Tema | Enlace |
 |----------|------|--------|
-| 1️⃣ | Canvas & ViewChild | [SOLUCION.md](./PREGUNTA1/SOLUCION.md) |
-| 2️⃣ | @Input/@Output | [SOLUCION.md](./PREGUNTA2/SOLUCION.md) |
-| 3️⃣ | Observable & Services | [SOLUCION.md](./PREGUNTA3/SOLUCION.md) |
-| 4️⃣ | Router & Routing | [SOLUCION.md](./PREGUNTA4/SOLUCION.md) |
-| 5️⃣ | Formularios Reactivos | [SOLUCION.md](./PREGUNTA5/SOLUCION.md) |
+| 1️⃣ | Canvas & ViewChild | [SOLUCION.md](./PREGUNTAS/PREGUNTA1/SOLUCION.md) |
+| 2️⃣ | @Input/@Output | [SOLUCION.md](./PREGUNTAS/PREGUNTA2/SOLUCION.md) |
+| 3️⃣ | Observable & Services | [SOLUCION.md](./PREGUNTAS/PREGUNTA3/SOLUCION.md) |
+| 4️⃣ | Router & Routing | [SOLUCION.md](./PREGUNTAS/PREGUNTA4/SOLUCION.md) |
+| 5️⃣ | Formularios Reactivos | [SOLUCION.md](./PREGUNTAS/PREGUNTA5/SOLUCION.md) |
 
 ---
 
@@ -434,14 +432,14 @@ PATRÓN 3: Router/URL (Pregunta 4)
 
 ### Paso 1: Leer Enunciado
 ```bash
-cat PREGUNTA1/ENUNCIADO.md
+cat PREGUNTAS/PREGUNTA1/ENUNCIADO.md
 # Entender qué pide el examen
 ```
 
 ### Paso 2: Ver Código ANTES (Sin resolver)
 ```bash
 git checkout sin-resolver
-cd PREGUNTA1
+cd PREGUNTAS/PREGUNTA1
 npm install
 ng serve
 # Intentar resolver usando solo el enunciado
@@ -451,7 +449,7 @@ ng serve
 ### Paso 3: Ver Código DESPUÉS (Resuelto)
 ```bash
 git checkout main
-cd PREGUNTA1
+cd PREGUNTAS/PREGUNTA1
 npm install
 ng serve
 # Ver cómo quedó realmente
@@ -459,7 +457,7 @@ ng serve
 
 ### Paso 4: Leer Documentación SOLUCION.md
 ```bash
-cat PREGUNTA1/SOLUCION.md
+cat PREGUNTAS/PREGUNTA1/SOLUCION.md
 # Leer cada paso
 # Entender el "por qué", no solo el "cómo"
 # Tomar 45-60 minutos
@@ -480,8 +478,8 @@ Cada pregunta incluye un `CONTEXTO.txt` con **todo el código fuente** en format
 
 ```bash
 # Copiar contenido
-cat PREGUNTA1/CONTEXTO.txt | pbcopy  # macOS
-cat PREGUNTA1/CONTEXTO.txt | xclip   # Linux
+cat PREGUNTAS/PREGUNTA1/CONTEXTO.txt | pbcopy  # macOS
+cat PREGUNTAS/PREGUNTA1/CONTEXTO.txt | xclip   # Linux
 
 # Pegar en:
 # - ChatGPT
@@ -708,11 +706,11 @@ Si tienes dudas:
 
 ## 🔗 Links Rápidos
 
-- [PREGUNTA 1 - Canvas](./PREGUNTA1/SOLUCION.md)
-- [PREGUNTA 2 - @Input/@Output](./PREGUNTA2/SOLUCION.md)
-- [PREGUNTA 3 - Observable/Services](./PREGUNTA3/SOLUCION.md)
-- [PREGUNTA 4 - Router](./PREGUNTA4/SOLUCION.md)
-- [PREGUNTA 5 - Reactive Forms](./PREGUNTA5/SOLUCION.md)
+- [PREGUNTA 1 - Canvas](./PREGUNTAS/PREGUNTA1/SOLUCION.md)
+- [PREGUNTA 2 - @Input/@Output](./PREGUNTAS/PREGUNTA2/SOLUCION.md)
+- [PREGUNTA 3 - Observable/Services](./PREGUNTAS/PREGUNTA3/SOLUCION.md)
+- [PREGUNTA 4 - Router](./PREGUNTAS/PREGUNTA4/SOLUCION.md)
+- [PREGUNTA 5 - Reactive Forms](./PREGUNTAS/PREGUNTA5/SOLUCION.md)
 
 ---
 
