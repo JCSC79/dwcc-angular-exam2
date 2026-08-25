@@ -1,0 +1,13 @@
+<div>
+    <label>
+        X:
+    </label>
+    <!-- ✅ ITEM 2: Conectar input con (input)="enviar()" para emitir eventos -->
+    <input type="number" [(ngModel)]="x" (input)="enviar()" />
+
+    <label>
+        Y:
+    </label>
+    <!-- ✅ ITEM 2: Lo mismo para Y -->
+    <input type="number" [(ngModel)]="y" (input)="enviar()" />
+</div>

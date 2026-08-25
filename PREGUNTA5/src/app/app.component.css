@@ -1,0 +1,51 @@
+div {
+    margin: 100px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    width: 420px;
+    font-family: 'Trebuchet MS';
+}
+
+h1 {
+    grid-column: span 4;
+    text-align: center;
+}
+
+/* CLAVE: o form desaparece como contedor visual */
+form {
+    display: contents;
+}
+
+label {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+input {
+    grid-column: 2 / span 3;
+    width: 280px;
+    text-align: right;
+}
+
+canvas {
+    border: 1px solid black;
+    grid-column: span 4;
+}
+
+/* Clase aplicada cando o input foi tocado e o valor é válido */
+.valido {
+    border: 2px solid green;
+}
+
+/* Clase aplicada cando o input foi tocado e o valor é inválido */
+.invalido {
+    border: 2px solid red;
+}
+
+/* Mensaxe de erro en cor vermella, ocupa todo o ancho da columna */
+.erro {
+    grid-column: 2 / span 3;
+    color: red;
+    font-size: 0.85rem;
+}
